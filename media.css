@@ -1,0 +1,26 @@
+@media (min-width: 200px) and (max-width: 1200px) {
+    .headh1{
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    font-size: large;
+  }
+  .navul li{
+    text-align: center;
+    font-size: small;
+  }
+  .navul{
+    gap: 25px;
+    width: 610px;
+    margin: 10px auto;
+    text-align: center;
+    display: flex;
+    text-align: center;
+    font-weight: 400;
+  } 
+}
+
+@media (max-width: 623px){
+
+  /* <i class="fa-solid fa-bars"></i> */
+}

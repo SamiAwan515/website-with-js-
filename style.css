@@ -1,0 +1,110 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+:root {
+    --primary-color: #0D5EBA;
+}
+*{
+    padding: 0%;
+    margin: 0%;
+    
+}
+.header{
+    /* border: 2px solid black; */
+    height: 88px;
+    box-shadow: 0px 9px 12px -3px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 0px 9px 12px -3px rgba(0,0,0,0.75);
+    -moz-box-shadow: 0px 9px 12px -3px rgba(0,0,0,0.75);
+    /* position: fixed; */
+    background-color: #ffffff;
+}
+.headerdiv{
+    /* border: 2px solid black; */
+    margin-top: 13px;
+    justify-content: space-between;
+}
+.headh1{
+    /* border: 2px solid black; */
+    color: var(--primary-color);
+    padding-left:40px;
+    
+    font-family: "Archivo Black", sans-serif;
+}
+.navul{
+    /* border: 2px solid black; */
+    justify-content: center;
+    list-style: none;
+    display: flex;
+    flex-direction: row ;
+    gap: 55px;
+    margin-top: 10px;
+}
+.navul li{
+   cursor: pointer;
+   font-size: 20px;
+   
+}
+.navul li a{
+ text-decoration: none;
+ color: black;  
+ font-weight: 500;
+}
+/* main image */
+.mainimg{
+    width: 100%;
+    height: 100vh;
+}
+/* JewelryType */
+/* 
+.JewelryTypeContainer{
+
+}
+.section2h2{
+ 
+}
+.imgdiv{
+    display: flex;
+    border: 2px solid black;
+    justify-content: space-between;
+    
+}
+.imgdiv img{
+width: 221.36px;
+height: 221.36px;
+} */
+ .section2{
+ margin-top: 50px;
+}
+.section2h2{
+    padding-left: 20px;
+}
+
+ .imgdiv{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 60px;
+  flex-wrap: wrap;
+
+}
+
+.items{
+  display: flex;
+  flex-direction: column;  
+  align-items: center;
+  text-align: center;
+}
+.items img{
+  width: 100%;
+  max-width: 221.36px;
+  border-radius: 180px;
+  
+}
+
+.items p{
+  margin-top: 5px;
+  font-size: 16px;
+  font-weight: 500;
+}
+section3 */
+/* .section3{
+
+}
